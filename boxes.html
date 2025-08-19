@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nested Circles</title>
+  <style>
+    .circle-container {
+      position: relative;
+      width: 150px;
+      height: 150px;
+      margin: 50px auto;
+    }
+    .circle {
+      position: absolute;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    #circle2 {
+      width: 150px;
+      height: 150px;
+      background-color: red;
+      border: 2px solid red;
+      top: 0;
+      left: 0;
+    }
+    #circle3 {
+      width: 120px;
+      height: 120px;
+      background-color: orange;
+      border: 2px solid orange;
+      top: 15px;
+      left: 15px;
+    }
+    #circle1 {
+      width: 100px;
+      height: 100px;
+      background-color: yellow;
+      border: 2px solid yellow;
+      top: 25px;
+      left: 25px;
+    }
+    #circle4 {
+      width: 90px;
+      height: 90px;
+      background-color: green;
+      border: 2px solid green;
+      top: 30px;
+      left: 30px;
+    }
+    #circle5 {
+      width: 70px;
+      height: 70px;
+      background-color: goldenrod;
+      border: 2px solid blue;
+      top: 40px;
+      left: 40px;
+    }
+  </style>
+</head>
+<body>
+  <div class="circle-container">
+    <div id="circle2" class="circle"></div>
+    <div id="circle3" class="circle"></div>
+    <div id="circle1" class="circle"></div>
+    <div id="circle4" class="circle"></div>
+    <div id="circle5" class="circle"></div>
+  </div>
+</body>
+</html>
